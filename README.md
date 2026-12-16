@@ -2,8 +2,6 @@
 
 A command-line tool that connects to a DuckDB database containing an OMOP CDM 5.4 dataset, extracts patient and clinical statistics across key domains, and produces a multi-sheet Excel workbook summarising the database contents.
 
-Uses DuckDB 2 via DuckDB.NET.Data.Full 2.0.1.
-
 ## Prerequisites
 
 - Docker
